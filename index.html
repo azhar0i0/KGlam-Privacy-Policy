@@ -1,220 +1,91 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>KGlam — Privacy Policy</title>
-  <style>
-    /* ---------- Inner CSS (responsive, clean) ---------- */
-    :root{
-      --bg: #f7f9fc;
-      --card: #ffffff;
-      --accent: #3B71CA;
-      --muted: #6b7280;
-      --text: #0f172a;
-      --radius: 12px;
-      --maxw: 900px;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KGlam – Official Website</title>
 
-    html,body{height:100%;}
-    body{
-      margin:0;
-      background: linear-gradient(180deg, var(--bg), #eef2fb 120%);
-      color:var(--text);
-      -webkit-font-smoothing:antialiased;
-      -moz-osx-font-smoothing:grayscale;
-      padding:32px 16px;
-      display:flex;
-      align-items:flex-start;
-      justify-content:center;
-    }
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
 
-    .container{
-      width:100%;
-      max-width:var(--maxw);
-      background:var(--card);
-      border-radius:var(--radius);
-      box-shadow: 0 6px 24px rgba(11,35,88,0.08);
-      padding:28px;
-      box-sizing:border-box;
-      border: 1px solid rgba(15,23,42,0.04);
-    }
+        body {
+            background: #f5f7fa;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            padding: 20px;
+        }
 
-    header{
-      display:flex;
-      gap:16px;
-      align-items:center;
-      margin-bottom:18px;
-    }
-    .logo{
-      width:56px;
-      height:56px;
-      border-radius:10px;
-      background:linear-gradient(135deg,var(--accent),#2b5ab1);
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      color:white;
-      font-weight:700;
-      font-size:20px;
-      box-shadow: 0 6px 18px rgba(59,113,202,0.18);
-    }
-    h1{font-size:20px; margin:0;}
-    p.lead{margin:6px 0 0; color:var(--muted); font-size:14px;}
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 650px;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.12);
+            text-align: center;
+        }
 
-    hr.sep{border:0; border-top:1px solid rgba(15,23,42,0.06); margin:20px 0;}
+        h1 {
+            font-size: 34px;
+            margin-bottom: 12px;
+            color: #111827;
+        }
 
-    section{margin-bottom:18px;}
-    section h2{
-      font-size:16px;
-      margin:0 0 8px;
-      display:flex;
-      align-items:center;
-      gap:10px;
-      color:var(--accent);
-    }
-    section p, section ul{color:var(--muted); font-size:14px; line-height:1.55; margin:0;}
-    ul{padding-left:20px; margin-top:8px;}
-    li{margin-bottom:6px;}
+        p {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
 
-    .note{
-      background: linear-gradient(90deg,#f6f9ff,#ffffff);
-      border:1px solid rgba(59,113,202,0.06);
-      padding:10px 12px;
-      border-radius:8px;
-      color:var(--muted);
-      font-size:13px;
-      margin-top:10px;
-    }
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            font-size: 16px;
+            font-weight: 600;
+            color: white;
+            background: #3B71CA;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: 0.3s;
+            box-shadow: 0 4px 14px rgba(59, 113, 202, 0.3);
+        }
 
-    footer{
-      margin-top:22px;
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      gap:12px;
-      flex-wrap:wrap;
-    }
-    .muted{color:var(--muted); font-size:13px;}
-    a.inline{
-      color:var(--accent);
-      text-decoration:none;
-      font-weight:600;
-    }
+        .btn:hover {
+            background: #2f5aa3;
+            box-shadow: 0 6px 20px rgba(59, 113, 202, 0.45);
+        }
 
-    /* Responsive tweaks */
-    @media (max-width:520px){
-      .container{padding:18px;}
-      .logo{width:48px;height:48px;font-size:18px;}
-      h1{font-size:18px;}
-    }
-  </style>
+        footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
 </head>
 <body>
-  <div class="container" role="main" aria-labelledby="title">
-    <header>
-      <div class="logo">KG</div>
-      <div>
-        <h1 id="title">Privacy Policy — KGlam</h1>
-        <p class="lead">Last updated: <strong>December 2, 2025</strong>.</p>
-      </div>
-    </header>
 
-    <hr class="sep" />
+    <div class="container">
+        <h1>Welcome to KGlam</h1>
+        <p>
+            This is the official website for KGlam where you can view our policies 
+            and learn more about how we protect your data and ensure full transparency.
+        </p>
 
-    <section id="intro">
-      <h2>1. Introduction</h2>
-      <p>
-        KGlam ("we", "us", "our") operates the KGlam web application and related services (the "Service").
-        This Privacy Policy explains what information we collect, how we use and share it, and the choices available to users.
-        This policy applies to visitors, users, and others who access or use the Service.
-      </p>
-    </section>
+        <a class="btn" href="privacy-policy.html">View Privacy Policy</a>
 
-    <section id="data-collected">
-      <h2>2. Information We Collect</h2>
-      <p>We collect only the information needed to provide, maintain, and improve the Service:</p>
-      <ul>
-        <li><strong>Account data:</strong> email address and password when you create or edit your account (demo or real).</li>
-        <li><strong>Profile information:</strong> name, display name, and profile-related fields you choose to provide.</li>
-        <li><strong>Usage data:</strong> non-identifying data about how the Service is used (pages visited, charts generated, interactions) to help improve UX.</li>
-        <li><strong>Local storage and cookies:</strong> locally stored preferences and session data used to maintain your session and UI preferences.</li>
-        <li><strong>Crash & diagnostic data:</strong> technical data emitted when errors occur (helps debugging).</li>
-      </ul>
-      <div class="note">
-        If you run KGlam in demo mode (as the repository README describes), demo credentials or mock authentication may be used for testing; avoid using real personal data in demo accounts.
-      </div>
-    </section>
+        <footer>
+            © 2025 KGlam. All Rights Reserved.
+        </footer>
+    </div>
 
-    <section id="how-we-use">
-      <h2>3. How We Use Information</h2>
-      <ul>
-        <li>To provide and operate the Service, including authentication, dashboards, and profile management.</li>
-        <li>To personalize and improve the user interface and features (e.g., charts and analytics views).</li>
-        <li>To communicate with you about updates, security notices, or administrative matters.</li>
-        <li>To detect, prevent, and address technical issues or abuse.</li>
-      </ul>
-    </section>
-
-    <section id="third-parties">
-      <h2>4. Third-Party Services & Tools</h2>
-      <p>
-        KGlam integrates or may rely on third-party libraries and hosting platforms for functionality and delivery (for example, Chart.js for charts and typical static hosts like Vercel for hosting).
-        These third parties may process data on our behalf. We do not sell personal data to third parties.
-      </p>
-      <p class="muted" style="margin-top:8px;">
-        <strong>Important:</strong> If you deploy KGlam yourself, review any third-party services you add (analytics, auth providers, error trackers) and update this policy accordingly.
-      </p>
-    </section>
-
-    <section id="cookies">
-      <h2>5. Cookies & Local Storage</h2>
-      <p>
-        We use cookies or local storage only for session management, preferences, and basic UI state. You can control cookie and storage usage via your browser settings.
-      </p>
-    </section>
-
-    <section id="data-retention">
-      <h2>6. Data Retention</h2>
-      <p>
-        We retain personal data only as long as necessary to provide the Service or as required by law. You can request deletion of personal data as described below.
-      </p>
-    </section>
-
-    <section id="security">
-      <h2>7. Security</h2>
-      <p>
-        We take reasonable administrative, technical, and physical measures to protect personal information. However, no method of transmission over the Internet or electronic storage is 100% secure. If you notice a security issue, contact us immediately.
-      </p>
-    </section>
-
-    <section id="your-rights">
-      <h2>8. Your Rights & Choices</h2>
-      <ul>
-        <li><strong>Access & correction:</strong> You may review and update profile information in your account settings.</li>
-        <li><strong>Deletion:</strong> Request deletion of your account data — we will comply unless legal obligations require retention.</li>
-        <li><strong>Opt-out:</strong> You may opt out of non-essential data collection (for example, analytics) where that option is provided in the deployed app.</li>
-      </ul>
-    </section>
-
-    <section id="children">
-      <h2>9. Children's Privacy</h2>
-      <p>
-        The Service is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe we have collected such information, please contact us to request deletion.
-      </p>
-    </section>
-
-    <section id="changes">
-      <h2>10. Changes to This Policy</h2>
-      <p>
-        We may update this Privacy Policy from time to time. If we make material changes, we will post a prominent notice and update the "Last updated" date at the top of this page.
-      </p>
-    </section>
-
-    <footer>
-      <div class="muted">KGlam — Modern Salon Management System</div>
-    </footer>
-  </div>
 </body>
 </html>
